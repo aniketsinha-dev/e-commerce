@@ -27,3 +27,7 @@ opencode.json
 
 # Agent temporary files
 .agent-tmp/
+
+.env
+.env.*
+!.env.example
